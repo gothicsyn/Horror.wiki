@@ -3,7 +3,7 @@
 ## Version 0.0.1
 Basic Setup of Unity 2018.
  
-## Added
+### Added
 * Initial setup for Unreal 5
 * Basic Character Controller Motion
 * Door Mechanics
@@ -11,10 +11,10 @@ Basic Setup of Unity 2018.
 * Lighting Effects
 * Torch
 
-## Fixed
+### Fixed
 * Debug code for line tracing to check interactions.
 
-## Changed
+### Changed
 * Updated gitignore to backup correct files
 * Interaction Mechanics
 * Character Controller
