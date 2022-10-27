@@ -14,7 +14,7 @@ Basic Setup of Unity 2018.
 ### Fixed
 * Debug code for line tracing to check interactions.
 
-### Changed
+### Updated
 * Updated gitignore to backup correct files
 * Interaction Mechanics
 * Character Controller
