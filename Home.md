@@ -10,6 +10,11 @@ Basic Setup of Unity 2018.
 * Interaction System
 * Lighting Effects
 * Torch
+* GNU License
+* Stamina System
+* Crouching
+* Headbob Mechanic
+* New Fonts
 
 ### Fixed
 * Debug code for line tracing to check interactions.
